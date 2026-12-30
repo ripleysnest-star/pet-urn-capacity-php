@@ -1,0 +1,15 @@
+{
+  "name": "whitedoe/pet-urn-capacity",
+  "description": "Zero-dependency PHP pet cremation urn interior volume calculator (1 cu in/lb + 10% + 3 safety margin).",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://whitedoeurns.com/pages/pet-urn-size-guide",
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "RipleysNest\\": "src/"
+    }
+  }
+}
